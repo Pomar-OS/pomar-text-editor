@@ -8,7 +8,7 @@
 - Encontrar (⌘F) e Substituir (⌥⌘F), com todas as ocorrências marcadas; ⌘G / ⇧⌘G; ⌘E usa a seleção.
 - Ortografia ao digitar pelo Hunspell (pt-BR), com sugestões no clique direito.
 - Contagem de palavras, Ajustar à Janela / à Página (⇧⌘W), Abrir Recente, Imprimir (⌘P) e Exportar como PDF.
-- Uma instância só: abrir outro arquivo pelo Celeiro abre uma janela nova no mesmo processo.
+- Uma instância só: abrir outro arquivo pelo app Arquivos abre uma janela nova no mesmo processo.
 """
 import json
 import os

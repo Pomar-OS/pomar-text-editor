@@ -1,7 +1,7 @@
 # Integrar: Editor de Texto (no lugar do Kate)
 
 Tudo está em `scripts/remote/arquivos/editor/`. Fora desta pasta nada foi alterado.
-O Kate continua instalado (40-desktop), só sai da Colheita e da Dock e deixa de ser o padrão do texto simples.
+O Kate continua instalado (40-desktop), só sai dos Apps e da Dock e deixa de ser o padrão do texto simples.
 O LibreOffice (já instalado pelo 40-desktop) é o motor invisível de .docx/.rtf; o `hunspell-pt-br` (o `instalar.sh`
 instala se faltar; ~1 MB, o mesmo dicionário do LibreOffice), o da ortografia.
 
@@ -22,7 +22,7 @@ No bloco `--remover`:
 
 Pacote (opcional na linha `apt_i`, o `instalar.sh` também cuida): `hunspell-pt-br`.
 
-## 2. Padrões, Dock e Colheita (fora desta pasta; não editei)
+## 2. Padrões, Dock e Apps (fora desta pasta; não editei)
 
 `70-usuario.sh`, junto dos outros `padrao` (o `instalar.sh` já grava o mesmo no mimeapps.list do usuário; estas
 linhas mantêm o 70-usuario como fonte única):
@@ -64,7 +64,7 @@ A Calculadora não precisa de chave: o nome é o mesmo nas duas marcas.
 teste_app "Editor de Texto"      editor/teste_editor.py   /usr/local/bin/macbook-editor
 chk "Texto simples abre no Editor"     "[ \"\$(sess xdg-mime query default text/plain)\" = macbook-editor.desktop ]"
 chk "Editor na Dock no lugar do Kate"  "ls $C/plank/dock1/launchers/ | grep -q macbook-editor.dockitem && ! ls $C/plank/dock1/launchers/ | grep -q org.kde.kate.dockitem"
-chk "Kate fora da Colheita"            "grep -q '^NoDisplay=true' /usr/local/share/applications/org.kde.kate.desktop"
+chk "Kate fora dos Apps"            "grep -q '^NoDisplay=true' /usr/local/share/applications/org.kde.kate.desktop"
 chk "Dicionário pt-BR para a ortografia" "[ -f /usr/share/hunspell/pt_BR.dic ]"
 ```
 
@@ -83,7 +83,7 @@ ser qualquer .txt ou .docx):
 | 2026-12-24 | Editor de Texto próprio (`macbook-editor`, PyQt5, estilo TextEdit) no lugar do Kate, que fica de reserva (NoDisplay) e deixa de ser o padrão de text/plain e RTF | O Kate é um editor de programador, cheio de painéis. O nosso segue o TextEdit: texto formatado ou simples (⇧⌘T), barra de formatação, régua, painel Fontes, Encontrar/Substituir, Ajustar à Página, contagem de palavras, abas e PDF |
 | 2026-12-24 | .docx/.rtf pelo LibreOffice sem janela (`soffice --headless --convert-to`, perfil próprio em ~/.cache/macbook-editor) | O Qt lê e grava HTML e grava ODT, mas não DOCX/RTF. O LibreOffice já está instalado; vira motor invisível (ODT do Qt → docx/rtf; docx/rtf/odt → HTML). O HTML do LibreOffice é ajustado para o Qt (tamanhos em pt, polegadas → pt). Sem LibreOffice, a mensagem diz o que instalar |
 | 2026-12-24 | Ortografia pela libhunspell por ctypes, sem pacote Python novo | O dicionário `hunspell-pt-br` e a biblioteca já vêm com o LibreOffice; carregar leva ~1 s e roda numa linha de execução à parte, sem travar a janela |
-| 2026-12-24 | Uma instância só (QLocalServer `macbook-editor-<uid>`) | Abrir vários arquivos pelo Celeiro não sobe um processo por arquivo: cada um abre numa janela nova do mesmo processo, como no Mac |
+| 2026-12-24 | Uma instância só (QLocalServer `macbook-editor-<uid>`) | Abrir vários arquivos pelos Arquivos não sobe um processo por arquivo: cada um abre numa janela nova do mesmo processo, como no Mac |
 
 ## 6. scripts/publicar/apps.py
 

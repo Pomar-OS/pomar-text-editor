@@ -1,7 +1,7 @@
 # Editor de Texto
 
 O TextEdit do macOS, feito para o Pomar OS (PyQt5). Substitui o Kate, que continua instalado como reserva (fora da
-Colheita e da Dock). Na marca `apple`, o nome visível pode ser "TextEdit" (chave `editor` do pacote de marca).
+Apps e da Dock). Na marca `apple`, o nome visível pode ser "TextEdit" (chave `editor` do pacote de marca).
 
 ## O que tem
 - Texto **formatado** e **simples**, como o TextEdit; Formatar ▸ **Converter em Texto Simples / Formatado** (⇧⌘T).
@@ -16,16 +16,16 @@ Colheita e da Dock). Na marca `apple`, o nome visível pode ser "TextEdit" (chav
 - **Ortografia** ao digitar pelo Hunspell (`hunspell-pt-br`, por ctypes, sem pacote Python extra), sugestões,
   Aprender e Ignorar no clique direito; Verificar Documento Agora (⌘;).
 - Visualizar ▸ Mostrar Contagem de Palavras; Formatar ▸ **Ajustar à Página / Ajustar à Janela** (⇧⌘W).
-- Abrir Recente, Duplicar (⇧⌘S), Salvar Como (⌥⇧⌘S), Reverter, Mostrar no Finder/Celeiro, Exportar como PDF, Imprimir
+- Abrir Recente, Duplicar (⇧⌘S), Salvar Como (⌥⇧⌘S), Reverter, Mostrar no Finder/Arquivos, Exportar como PDF, Imprimir
   (⌘P), abas (Janela ▸ Mesclar Todas as Janelas / Mover Aba para Nova Janela), Transformações e Fala.
-- Uma instância só: abrir outro arquivo pelo Celeiro abre uma janela nova no mesmo processo.
+- Uma instância só: abrir outro arquivo pelos Arquivos abre uma janela nova no mesmo processo.
 - Claro/escuro seguindo o sistema na hora; menus no padrão do projeto (barra global, ⌘ = Ctrl pelo keyd).
 
 ## Arquivos
 - `editor.py` → `/usr/local/bin/macbook-editor`
 - `formatos.py`, `ortografia.py` → `/usr/local/share/pomar/editor/`
 - `macbook-editor.desktop` (MimeType de texto simples, RTF, ODT, DOCX, DOC, HTML, Markdown)
-- `instalar.sh` (root: `instalar.sh <usuário>`, `--remover <usuário>`): instala, esconde o Kate da Colheita, troca o
+- `instalar.sh` (root: `instalar.sh <usuário>`, `--remover <usuário>`): instala, esconde o Kate dos Apps, troca o
   Kate pelo Editor na Dock e torna o Editor o padrão de text/plain, text/rtf, application/rtf, text/markdown e text/x-log.
 - `teste_editor.py`: `python3 teste_editor.py [/usr/local/bin/macbook-editor]` (offscreen; as conversões pelo
   LibreOffice são puladas se não houver `soffice`).

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Editor de Texto do Pomar OS (estilo TextEdit) no lugar do Kate, que fica instalado como reserva (fora da Colheita
+# Editor de Texto do Pomar OS (estilo TextEdit) no lugar do Kate, que fica instalado como reserva (fora dos Apps
 # e da Dock). Idempotente.
 #   /usr/local/bin/macbook-editor                       o app
 #   /usr/local/share/pomar/editor/{formatos,ortografia}.py
