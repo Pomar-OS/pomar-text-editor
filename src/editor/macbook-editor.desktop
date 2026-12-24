@@ -1,0 +1,20 @@
+[Desktop Entry]
+Type=Application
+Name=Editor de Texto
+X-Pomar-Nome=editor
+X-Pomar-Name[en]={editor}
+Name[en]=Text Editor
+GenericName=Editor de Texto
+Comment=Textos simples e formatados: .txt, .rtf, .odt, .docx e .html
+Exec=macbook-editor %F
+Icon=accessories-text-editor
+Terminal=false
+Categories=Utility;TextEditor;Office;WordProcessor;Qt;
+Keywords=texto;editor;textedit;bloco de notas;rtf;docx;odt;txt;kate;kwrite;
+MimeType=text/plain;text/rtf;application/rtf;application/vnd.oasis.opendocument.text;application/vnd.openxmlformats-officedocument.wordprocessingml.document;application/msword;text/html;text/markdown;text/x-log;text/csv;
+StartupWMClass=macbook-editor
+Actions=novo;
+
+[Desktop Action novo]
+Name=Novo Documento
+Exec=macbook-editor
